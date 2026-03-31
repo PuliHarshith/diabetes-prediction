@@ -7,5 +7,8 @@ RUN pip install --no-cache-dir flask numpy tensorflow
 COPY . .
 
 EXPOSE 7860
+ENV FLASK_APP=app.py
+ENV FLASK_RUN_HOST=0.0.0.0
+ENV FLASK_RUN_PORT=7860
 
-CMD ["python", "app.py"]
+CMD ["flask", "run", "--host=0.0.0.0", "--port=7860"]
