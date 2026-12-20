@@ -159,4 +159,4 @@ def home():
     return render_template_string(HTML, fields=FIELDS, prediction=prediction)
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run()

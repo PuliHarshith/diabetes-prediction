@@ -1,0 +1,5 @@
+flask
+gunicorn
+keras==3.10.0  # version the model file was saved with
+tensorflow==2.19.0
+numpy
